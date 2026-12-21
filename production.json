@@ -4,8 +4,8 @@
   "configVersion": 1,
   "backend": {
     "provider": "supabase",
-    "url": "https://rnbzblkolmuisebrbrtb.supabase.co",
-    "publishableKey": "sb_publishable_-Qb-eWDhhVt1gBXiG9q0mA_DNmKLdDR"
+    "url": "https://eaukmrnepedvozulwhap.supabase.co",
+    "publishableKey": "sb_publishable__9aaqD4s7lPgTYuA57sY8A_N1F2joC4"
   },
   "features": {
     "downloadsEnabled": true,
